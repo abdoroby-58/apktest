@@ -1,0 +1,6 @@
+{
+  "name": "MIND TAP",
+  "description": "أداة مساعدة عربية لإدارة الضغط المتكرر على البث المباشر مع تحكم بالسرعة وزر عائم وحسابات واشتراكات آمنة عبر واجهة برمجية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

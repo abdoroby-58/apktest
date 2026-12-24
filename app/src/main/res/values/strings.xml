@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">MIND TAP</string>
+    <string name="app_tagline">مساعد اللمس الذكي للبث المباشر</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">التحكم</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_notices">الإشعارات</string>
+    <string name="nav_account">الحساب</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">MIND TAP — مساعد اللمس</string>
+    <string name="accessibility_service_description">يُستخدم لإرسال لمسات مساعدة مرئية فقط عند تشغيل الزر العائم من قِبلك، لمساعدتك على تقليل إجهاد الضغط المتكرر. لا يقرأ التطبيق محتوى الشاشة أو كلمات المرور ولا يعمل في الخلفية دون علمك.</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_assistant_name">حالة مساعد اللمس</string>
+    <string name="channel_assistant_desc">يعرض حالة تشغيل MIND TAP مع زر إيقاف فوري</string>
+    <string name="channel_notices_name">إشعارات المطور</string>
+    <string name="channel_notices_desc">رسائل وتحديثات مرسلة من لوحة التحكم</string>
+
+    <!-- Assistant Notification -->
+    <string name="notif_running_title">MIND TAP نشط الآن</string>
+    <string name="notif_running_body">تم تنفيذ %1$d ضغطة — اضغط للإيقاف الفوري</string>
+    <string name="notif_paused_title">MIND TAP متوقف مؤقتاً</string>
+    <string name="notif_paused_body">الزر العائم جاهز للمتابعة أو الإغلاق</string>
+    <string name="notif_action_stop">إيقاف فوري</string>
+    <string name="notif_action_pause">إيقاف مؤقت</string>
+    <string name="notif_action_resume">متابعة</string>
+
+    <!-- Accessibility Overlay -->
+    <string name="overlay_start">تشغيل</string>
+    <string name="overlay_pause">إيقاف مؤقت</string>
+    <string name="overlay_stop">إيقاف</string>
+    <string name="overlay_close">إغلاق العائم</string>
+    <string name="overlay_target_desc">اسحب المؤشر فوق زر الإعجاب</string>
+    <string name="overlay_count_format">%1$d</string>
+
+    <!-- Status Labels -->
+    <string name="status_idle">متوقف</string>
+    <string name="status_ready">جاهز للتشغيل</string>
+    <string name="status_running">قيد التشغيل</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_permission_needed">يلزم تفعيل الصلاحية</string>
+
+    <!-- Home Actions -->
+    <string name="action_emergency_stop">إيقاف فوري</string>
+    <string name="action_show_overlay">إظهار الزر العائم</string>
+    <string name="action_hide_overlay">إخفاء الزر العائم</string>
+    <string name="action_start_tapping">بدء اللمس المساعد</string>
+    <string name="action_pause_tapping">إيقاف مؤقت</string>
+    <string name="action_reset_counter">تصفير العداد</string>
+    <string name="action_open_accessibility">فتح إعدادات إمكانية الوصول</string>
+    <string name="action_review_disclosure">مراجعة الإفصاح والسياسات</string>
+
+    <!-- Speeds -->
+    <string name="speed_section_title">سرعة اللمس الآمنة</string>
+    <string name="speed_slow">بطيء</string>
+    <string name="speed_medium">متوسط</string>
+    <string name="speed_fast">سريع</string>
+    <string name="speed_custom">مخصص</string>
+    <string name="speed_interval_label">الفاصل الزمني: %1$d مللي ثانية</string>
+    <string name="speed_rate_label">حوالي %1$s ضغطة / ثانية</string>
+    <string name="speed_bounds_hint">الحدود الآمنة: 100 – 2000 مللي ثانية (الحد الأقصى 10 ضغطات/ثانية)</string>
+
+    <!-- Policy Disclosure -->
+    <string name="disclosure_title">إفصاح الشفافية وسياسات الاستخدام</string>
+    <string name="disclosure_body">يستخدم تطبيق MIND TAP واجهة إمكانية الوصول الرسمية في Android (AccessibilityService) حصرياً لإرسال لمسات مرئية في الموضع الذي تحدده أنت عند تشغيل الزر العائم.\n\n• لا يقرأ التطبيق محتوى الشاشة أو الرسائل أو كلمات المرور (canRetrieveWindowContent = false).\n• لا يعمل في الخلفية بشكل مخفي، ويمكنك إيقافه فوراً من الزر العائم أو الإشعار أو من داخل التطبيق.\n• تُقيّد سياسات Google Play استخدام واجهات إمكانية الوصول للأتمتة العامة، كما قد تحظر شروط استخدام TikTok الضغط الآلي أو الأدوات الخارجية. استخدم التطبيق على مسؤوليتك وبعد مراجعة الشروط الرسمية.</string>
+    <string name="disclosure_accept">أفهم وأوافق</string>
+    <string name="disclosure_cancel">إلغاء</string>
+
+    <!-- History -->
+    <string name="history_title">سجل الجلسات</string>
+    <string name="history_empty_title">لا توجد جلسات مسجّلة بعد</string>
+    <string name="history_empty_body">عند تشغيل المساعد وإيقافه، ستُحفظ إحصاءات جلساتك الحقيقية محلياً على جهازك هنا دون فقدانها عند التحديث.</string>
+    <string name="history_clear">مسح السجل</string>
+
+    <!-- Notices -->
+    <string name="notices_title">إشعارات المطور</string>
+    <string name="notices_refresh">تحديث</string>
+    <string name="notices_open_link">فتح الرابط الخارجي</string>
+    <string name="notices_empty_title">لا توجد إشعارات حالياً</string>
+    <string name="notices_empty_body">ستظهر هنا التنبيهات المحلية التي تضيفها من لوحة الإدارة المحلية داخل التطبيق.</string>
+
+    <!-- Local Mode Info -->
+    <string name="server_not_configured_title">وضع العمل المحلي (Offline)</string>
+    <string name="server_not_configured_body">يعمل التطبيق محلياً بالكامل عبر قاعدة Room SQLite على هذا الجهاز دون Firebase أو خادم خارجي.</string>
+
+    <!-- Local Profile -->
+    <string name="auth_login_title">الملف المحلي</string>
+    <string name="auth_register_title">إنشاء ملف محلي</string>
+    <string name="auth_forgot_title">استعادة الرمز</string>
+    <string name="auth_reset_title">تعيين رمز جديد</string>
+    <string name="auth_identifier_label">الاسم أو الهاتف أو البريد</string>
+    <string name="auth_name_label">الاسم الكامل</string>
+    <string name="auth_username_label">اسم المستخدم</string>
+    <string name="auth_email_label">البريد الإلكتروني</string>
+    <string name="auth_phone_label">رقم الهاتف</string>
+    <string name="auth_password_label">رمز PIN</string>
+    <string name="auth_new_password_label">رمز PIN الجديد</string>
+    <string name="auth_reset_code_label">رمز التحقق</string>
+    <string name="auth_no_google_note">ملف مستخدم محلي مستقل — دون تسجيل دخول Google أو Firebase.</string>
+    <string name="auth_logout">إغلاق الجلسة</string>
+    <string name="auth_edit_profile">تعديل الملف المحلي</string>
+    <string name="auth_save">حفظ التغييرات</string>
+
+    <!-- Subscription -->
+    <string name="sub_title">حالة الاشتراك</string>
+    <string name="sub_free">النسخة المجانية</string>
+    <string name="sub_premium">Premium</string>
+    <string name="sub_expired_note">عند انتهاء اشتراك Premium يعود الحساب تلقائياً إلى النسخة المجانية دون حذف حسابك أو بياناتك.</string>
+
+    <!-- Devices -->
+    <string name="devices_title">الأجهزة المرتبطة</string>
+    <string name="devices_privacy_note">يُعرّف كل تثبيت بمعرّف عشوائي آمن فقط دون قراءة بصمة الجهاز أو IMEI أو عنوان MAC. تغيير الهاتف لا يُفقدك الحساب أو الاشتراك.</string>
+
+    <!-- Updates -->
+    <string name="update_title">تحديثات التطبيق</string>
+    <string name="update_current_version">الإصدار الحالي: %1$s (%2$d)</string>
+    <string name="update_check">فحص التحديثات</string>
+    <string name="update_download_external">تنزيل APK عبر المتصفح</string>
+    <string name="update_optional">تحديث اختياري</string>
+    <string name="update_required">تحديث مطلوب</string>
+    <string name="update_safety_note">لا يثبّت التطبيق ملفات APK تلقائياً ولا يحذف بياناتك عند التحديث.</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_url">الرابط الخارجي غير آمن أو غير صالح (يُسمح بروابط HTTPS فقط).</string>
+</resources>
